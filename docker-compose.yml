@@ -1,0 +1,124 @@
+networks:
+  ad-net:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.28.0.0/24
+
+volumes:
+  samba-logs:
+  opensearch-data:
+
+services:
+
+  samba-dc:
+    build: ./samba-dc
+    container_name: samba-dc
+    hostname: dc1
+    privileged: true
+    networks:
+      ad-net:
+        ipv4_address: 172.28.0.10
+    ports:
+      - "53:53/tcp"
+      - "53:53/udp"
+      - "88:88/tcp"
+      - "88:88/udp"
+      - "389:389/tcp"
+      - "636:636/tcp"
+      - "445:445/tcp"
+    environment:
+      SAMBA_ADMIN_PASSWORD: ${SAMBA_ADMIN_PASSWORD}
+    volumes:
+      - samba-logs:/var/log/samba
+    restart: unless-stopped
+
+  opensearch:
+    image: opensearchproject/opensearch:2.13.0
+    container_name: opensearch
+    networks:
+      ad-net:
+        ipv4_address: 172.28.0.20
+    ports:
+      - "9200:9200"
+    environment:
+      - discovery.type=single-node
+      - OPENSEARCH_INITIAL_ADMIN_PASSWORD=${OPENSEARCH_ADMIN_PASSWORD}
+      - "OPENSEARCH_JAVA_OPTS=-Xms512m -Xmx512m"
+    volumes:
+      - opensearch-data:/usr/share/opensearch/data
+    restart: unless-stopped
+
+  opensearch-dashboards:
+    image: opensearchproject/opensearch-dashboards:2.13.0
+    container_name: opensearch-dashboards
+    networks:
+      ad-net:
+        ipv4_address: 172.28.0.21
+    ports:
+      - "5601:5601"
+    environment:
+      - OPENSEARCH_HOSTS=https://opensearch:9200
+      - OPENSEARCH_USERNAME=admin
+      - OPENSEARCH_PASSWORD=${OPENSEARCH_ADMIN_PASSWORD}
+    depends_on:
+      - opensearch
+    restart: unless-stopped
+
+  normalizer:
+    build: ./normalizer
+    container_name: normalizer
+    networks:
+      ad-net:
+        ipv4_address: 172.28.0.30
+    ports:
+      - "8001:8000"
+    volumes:
+      - samba-logs:/var/log/samba:ro
+    environment:
+      OPENSEARCH_URL: https://opensearch:9200
+      OPENSEARCH_PASSWORD: ${OPENSEARCH_ADMIN_PASSWORD}
+    depends_on:
+      - opensearch
+    restart: unless-stopped
+
+  detection-engine:
+    build: ./detection-engine
+    container_name: detection-engine
+    networks:
+      ad-net:
+        ipv4_address: 172.28.0.40
+    environment:
+      OPENSEARCH_URL: https://opensearch:9200
+      OPENSEARCH_PASSWORD: ${OPENSEARCH_ADMIN_PASSWORD}
+    depends_on:
+      - opensearch
+      - normalizer
+    restart: unless-stopped
+
+  alert-api:
+    build: ./alert-api
+    container_name: alert-api
+    networks:
+      ad-net:
+        ipv4_address: 172.28.0.50
+    ports:
+      - "8002:8000"
+    environment:
+      OPENSEARCH_URL: https://opensearch:9200
+      OPENSEARCH_PASSWORD: ${OPENSEARCH_ADMIN_PASSWORD}
+    depends_on:
+      - opensearch
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    container_name: frontend
+    networks:
+      ad-net:
+        ipv4_address: 172.28.0.60
+    ports:
+      - "3000:80"
+    depends_on:
+      - alert-api
+    restart: unless-stopped

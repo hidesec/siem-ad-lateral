@@ -1,0 +1,37 @@
+# Secrets
+.env
+
+# Samba logs & lab data (tidak commit log nyata)
+samples/*.log
+samples/*.raw
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Node / React
+node_modules/
+frontend/dist/
+frontend/build/
+.next/
+
+# OpenSearch / Elasticsearch data
+opensearch-data/
+
+# Docker volumes
+*.dockervol
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

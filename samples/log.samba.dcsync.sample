@@ -1,0 +1,9 @@
+{"timestamp": "2026-07-03T06:37:45.423268+0000", "type": "Authentication", "Authentication": {"version": {"major": 1, "minor": 2}, "eventId": 4624, "logonId": "0", "logonType": 3, "status": "NT_STATUS_OK", "localAddress": "ipv4:172.28.0.10:49153", "remoteAddress": "ipv4:172.28.0.1:37128", "serviceDescription": "DCE/RPC", "authDescription": "NTLMSSP", "clientDomain": "lab.internal", "clientAccount": "administrator", "workstation": "", "becameAccount": "Administrator", "becameDomain": "LAB", "becameSid": "S-1-5-21-2975853034-3253046825-1339994008-500", "mappedAccount": "administrator", "mappedDomain": "lab.internal", "netlogonComputer": null, "netlogonTrustAccount": null, "netlogonNegotiateFlags": "0x00000000", "netlogonSecureChannelType": 0, "netlogonTrustAccountSid": null, "passwordType": "NTLMv2", "duration": 5722}}
+[2026/07/03 06:37:45.461365,  3] ../../source4/rpc_server/drsuapi/dcesrv_drsuapi.c:88(dcesrv_drsuapi_DsBind)
+  dcesrv_drsuapi_DsBind: doing DsBind with system_session
+[2026/07/03 06:37:45.474311,  0] ../../source4/rpc_server/drsuapi/getncchanges.c:2900(dcesrv_drsuapi_DsGetNCChanges)
+  ../../source4/rpc_server/drsuapi/getncchanges.c:2900: Failed to decode remote prefixMap: WERR_INVALID_PARAMETER
+[2026/07/03 06:37:45.480557,  0] ../../source4/rpc_server/drsuapi/getncchanges.c:2900(dcesrv_drsuapi_DsGetNCChanges)
+  ../../source4/rpc_server/drsuapi/getncchanges.c:2900: Failed to decode remote prefixMap: WERR_INVALID_PARAMETER
+[2026/07/03 06:37:45.482086,  3] ../../source4/samba/service_stream.c:67(stream_terminate_connection)
+  stream_terminate_connection: Terminating connection - 'dcesrv: NT_STATUS_CONNECTION_DISCONNECTED'

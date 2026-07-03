@@ -1,0 +1,14 @@
+id: dcsync_attempt
+title: Possible DCSync / Directory Replication Attack
+description: DsGetNCChanges call detected in Samba AD DC logs, indicating possible credential dumping via DRSUAPI (T1003.006 / impacket-secretsdump)
+severity: critical
+mitre_attack: T1003.006
+enabled: true
+detection:
+  event_type: dcsync_attempt
+  filters: []
+  group_by: log_source
+  threshold:
+    count: 1
+    window_seconds: 300
+alert_dedup_seconds: 600

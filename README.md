@@ -24,10 +24,11 @@ Rules are YAML files — adding a new detection means writing a YAML file and a 
 
 ```
 Samba AD DC (172.28.0.10)
-  log.samba, log.smbd
+  log.<client-IP>  (SMB auth events per client)
+  log.%m           (Samba AD process: DCE/RPC auth + DRSUAPI events)
        │
-       ▼  Filebeat tail
-  Normalizer  ─── regex parsers → normalized JSON
+       ▼  Python tailer (1s polling, all log.* files)
+  Normalizer  ─── JSON auth parser + DRSUAPI text parser → normalized events
   (172.28.0.30)
        │
        ▼
@@ -131,25 +132,31 @@ Untuk start/stop rutin, lihat `DOCKER_CHEATSHEET.md`.
 1. Buat file YAML baru di `detection-engine/rules/`:
 
 ```yaml
+id: suspicious_smb_enum
 title: Suspicious SMB Enumeration
-id: b3f1a2c0-1234-0000-0000-000000000001
 description: Multiple failed SMB auth attempts suggesting share enumeration
-detection:
-  event_type: auth_failed
-  field: raw_message
-  pattern: "smb.*NTLMSSP_AUTH.*failed"
-  threshold:
-    count: 3
-    window_seconds: 30
-    group_by: src_ip
 severity: medium
 mitre_attack: T1021.002
 enabled: true
+detection:
+  event_type: auth_failed
+  filters: []
+  group_by: src_ip
+  threshold:
+    count: 3
+    window_seconds: 30
+alert_dedup_seconds: 300
 ```
 
-Full schema reference: `Technical_Spec_SIEM_AD_Samba.md §4`.
+Field `filters` bisa diisi untuk mencocokkan field spesifik di event, contoh:
 
-2. Tulis unit test di `detection-engine/tests/` menggunakan sample log nyata dari `samples/`. Rules tanpa test tidak diterima.
+```yaml
+filters:
+  - field: metadata.auth_type
+    value: Kerberos
+```
+
+2. Tulis unit test di `detection-engine/tests/` pakai `apply_threshold` dari `matcher.py`. Rules tanpa test tidak diterima.
 
 3. Reload: `docker compose restart detection-engine`
 
@@ -164,7 +171,7 @@ Setelah domain running, generate serangan dan capture log-nya:
 ```bash
 crackmapexec smb 172.28.0.10 -u users.txt -p passwords.txt --continue-on-success
 
-docker cp samba-dc:/var/log/samba/log.samba ./samples/log.samba.brute_force.sample
+docker cp samba-dc:/var/log/samba/log.172.28.0.1 ./samples/log.samba.brute_force.sample
 ```
 
 Hanya file `.sample` yang masuk repo — file `.log` mentah di-exclude oleh `.gitignore`.

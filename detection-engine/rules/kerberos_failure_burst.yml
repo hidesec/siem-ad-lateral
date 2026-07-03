@@ -1,0 +1,16 @@
+id: kerberos_failure_burst
+title: Kerberos Authentication Failure Burst
+description: Multiple Kerberos authentication failures in a short window may indicate ticket forgery or pass-the-ticket attempts
+severity: high
+mitre_attack: T1558
+enabled: true
+detection:
+  event_type: auth_failed
+  filters:
+    - field: metadata.auth_type
+      value: Kerberos
+  group_by: src_ip
+  threshold:
+    count: 3
+    window_seconds: 30
+alert_dedup_seconds: 300

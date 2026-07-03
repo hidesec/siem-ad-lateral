@@ -1,0 +1,523 @@
+  added interface eth0 ip=172.28.0.10 bcast=172.28.0.255 netmask=255.255.255.0
+[2026/07/02 17:35:32.506732,  0] ../../source3/smbd/server.c:1741(main)
+  smbd version 4.17.12-Debian started.
+  Copyright Andrew Tridgell and the Samba Team 1992-2022
+[2026/07/02 17:35:32.506756,  2] ../../source3/smbd/server.c:1744(main)
+  uid=0 gid=0 euid=0 egid=0
+[2026/07/02 17:35:32.506859,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:35:32.506862,  2] ../../source3/lib/dmallocmsg.c:78(register_dmalloc_msgs)
+  Registered MSG_REQ_DMALLOC_MARK and LOG_CHANGED
+[2026/07/02 17:35:32.506899,  3] ../../source3/param/loadparm.c:3978(lp_load_ex)
+  lp_load_ex: refreshing parameters
+[2026/07/02 17:35:32.506919,  3] ../../source3/param/loadparm.c:559(init_globals)
+  Initialising global parameters
+[2026/07/02 17:35:32.506924,  2] ../../source3/param/loadparm.c:328(max_open_files)
+  rlimit_max: increasing rlimit_max (1024) to minimum Windows limit (16384)
+[2026/07/02 17:35:32.506953,  3] ../../source3/param/loadparm.c:2880(lp_do_section)
+  Processing section "[global]"
+[2026/07/02 17:35:32.506980,  2] ../../source3/param/loadparm.c:2897(lp_do_section)
+  Processing section "[sysvol]"
+[2026/07/02 17:35:32.506994,  2] ../../source3/param/loadparm.c:2897(lp_do_section)
+  Processing section "[netlogon]"
+[2026/07/02 17:35:32.507012,  3] ../../source3/param/loadparm.c:1681(lp_add_ipc)
+  adding IPC service
+  added interface eth0 ip=172.28.0.10 bcast=172.28.0.255 netmask=255.255.255.0
+[2026/07/02 17:35:32.507164,  3] ../../source3/smbd/server.c:1808(main)
+  loaded services
+[2026/07/02 17:35:32.508404,  1] ../../source3/profile/profile.c:53(set_profile_level)
+  INFO: Profiling turned OFF from pid 15
+[2026/07/02 17:35:32.508418,  3] ../../source3/smbd/server.c:1840(main)
+  Becoming a daemon.
+[2026/07/02 17:35:32.508561,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:35:32.583180,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:35:32.588715,  3] ../../source3/lib/util_procid.c:53(pid_to_procid)
+  pid_to_procid: messaging_dgm_get_unique failed: No such file or directory
+[2026/07/02 17:35:32.589227,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:35:32.590341,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:35:32.591877,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:35:32.592115,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:35:32.592551,  2] ../../lib/tdb_wrap/tdb_wrap.c:65(tdb_wrap_log)
+  tdb(/var/lib/samba/registry.tdb): tdb_open_ex: could not open file /var/lib/samba/registry.tdb: No such file or directory
+[2026/07/02 17:35:32.592568,  3] ../../lib/dbwrap/dbwrap_tdb.c:484(db_open_tdb)
+  Could not open tdb: No such file or directory
+[2026/07/02 17:35:32.613445,  2] ../../lib/tdb_wrap/tdb_wrap.c:65(tdb_wrap_log)
+  tdb(/var/lib/samba/account_policy.tdb): tdb_open_ex: could not open file /var/lib/samba/account_policy.tdb: No such file or directory
+[2026/07/02 17:35:32.613471,  3] ../../lib/dbwrap/dbwrap_tdb.c:484(db_open_tdb)
+  Could not open tdb: No such file or directory
+[2026/07/02 17:35:32.613601,  2] ../../source3/passdb/account_pol.c:356(account_policy_get)
+  account_policy_get: tdb_fetch_uint32_t failed for type 1 (min password length), returning 0
+[2026/07/02 17:35:32.613615,  2] ../../source3/passdb/account_pol.c:356(account_policy_get)
+  account_policy_get: tdb_fetch_uint32_t failed for type 2 (password history), returning 0
+[2026/07/02 17:35:32.613622,  2] ../../source3/passdb/account_pol.c:356(account_policy_get)
+  account_policy_get: tdb_fetch_uint32_t failed for type 3 (user must logon to change password), returning 0
+[2026/07/02 17:35:32.613628,  2] ../../source3/passdb/account_pol.c:356(account_policy_get)
+  account_policy_get: tdb_fetch_uint32_t failed for type 4 (maximum password age), returning 0
+[2026/07/02 17:35:32.613639,  2] ../../source3/passdb/account_pol.c:356(account_policy_get)
+  account_policy_get: tdb_fetch_uint32_t failed for type 5 (minimum password age), returning 0
+[2026/07/02 17:35:32.613646,  2] ../../source3/passdb/account_pol.c:356(account_policy_get)
+  account_policy_get: tdb_fetch_uint32_t failed for type 6 (lockout duration), returning 0
+[2026/07/02 17:35:32.613652,  2] ../../source3/passdb/account_pol.c:356(account_policy_get)
+  account_policy_get: tdb_fetch_uint32_t failed for type 7 (reset count minutes), returning 0
+[2026/07/02 17:35:32.613658,  2] ../../source3/passdb/account_pol.c:356(account_policy_get)
+  account_policy_get: tdb_fetch_uint32_t failed for type 8 (bad lockout attempt), returning 0
+[2026/07/02 17:35:32.613664,  2] ../../source3/passdb/account_pol.c:356(account_policy_get)
+  account_policy_get: tdb_fetch_uint32_t failed for type 9 (disconnect time), returning 0
+[2026/07/02 17:35:32.613670,  2] ../../source3/passdb/account_pol.c:356(account_policy_get)
+  account_policy_get: tdb_fetch_uint32_t failed for type 10 (refuse machine password change), returning 0
+[2026/07/02 17:35:32.629732,  2] ../../source3/smbd/server.c:1379(smbd_parent_loop)
+  waiting for connections
+[2026/07/02 17:50:32.699015,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:50:32.704274,  2] ../../source3/smbd/server.c:832(remove_child_pid)
+  Could not find child 98 -- ignoring
+[2026/07/02 17:57:09.360344,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:57:09.362711,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:57:09.363898,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:57:09.373524,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:57:09.375855,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:57:09.376301,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:57:09.423659,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:57:09.426125,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:57:09.426605,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:57:09.430622,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:57:09.434033,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:57:09.434604,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:57:09.449993,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:57:09.451979,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:57:09.452224,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:57:09.455006,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:57:09.457336,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:57:09.457751,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:57:09.477537,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:57:09.479939,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:57:09.480404,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:57:09.484065,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:57:09.486601,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:57:09.487226,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:57:09.505526,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:57:09.508188,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:57:09.508641,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:57:09.512177,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:57:09.513615,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:57:09.513886,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:57:31.954385,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:57:31.957214,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:57:31.957658,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:57:32.007896,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:57:32.010311,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:57:32.010768,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:57:32.053726,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:57:32.056233,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:57:32.056562,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:57:32.104171,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:57:32.106787,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:57:32.107285,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.112814,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.114370,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.114627,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.119766,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.122100,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.122546,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.155519,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.157095,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.157373,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.160309,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.162901,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.163538,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.180251,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.181981,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.182282,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.185586,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.187398,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.187699,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.202655,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.205334,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.205945,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.209628,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.212182,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.213016,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.228889,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.231306,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.231767,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.235304,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.236749,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.237022,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.253810,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.256089,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.256394,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.259459,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.260849,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.261123,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.276206,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.278734,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.279388,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.283163,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.284705,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.284972,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.305387,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.306976,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.307284,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.310925,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.315161,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.315683,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.334572,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.336743,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.337110,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.341008,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.344130,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.344607,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.362044,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.364674,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.365100,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.368547,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.370902,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.371552,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.387386,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.390275,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.390765,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.394138,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.396626,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.397122,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.412416,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.415138,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.415618,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.419338,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.421832,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.422314,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.435763,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.438125,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.438589,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.442310,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.444738,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.445292,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.461902,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.464357,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.464784,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.468304,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.470629,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.471224,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.490507,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.492295,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.492571,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.495509,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.496910,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.497150,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.915390,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.917373,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.917735,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.920919,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.922979,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.923265,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.933294,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.935886,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.936198,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.939742,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.942111,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.942537,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.959989,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.962897,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.963492,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.967522,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.969186,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.969463,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.983225,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.984638,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.984895,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:51.987847,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:51.990918,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:51.991454,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:52.008308,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:52.010631,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:52.011051,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:52.016380,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:52.018097,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:52.018382,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:52.032984,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:52.035393,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:52.035825,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:52.040538,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:52.042501,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:52.042783,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:52.056806,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:52.059384,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:52.059716,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:52.063152,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:52.066119,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:52.066663,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:52.081175,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:52.083448,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:52.083722,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:52.086660,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:52.089127,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:52.089542,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:52.109659,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:52.111993,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:52.112416,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:52.116180,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:52.118549,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:52.119032,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:52.134786,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:52.136565,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:52.136849,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:52.140965,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:52.143639,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:52.144006,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:52.160243,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:52.163072,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:52.163659,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:52.168109,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:52.169620,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:52.169880,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:52.183396,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:52.184843,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:52.185091,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:52.188415,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:52.190960,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:52.191424,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:52.208034,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:52.210362,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:52.210653,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:52.213770,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:52.216200,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:52.216679,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:52.235261,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:52.236873,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:52.237142,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:52.241274,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:52.243585,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:52.243857,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:52.261059,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:52.264104,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:52.264602,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)
+[2026/07/02 17:58:52.268271,  2] ../../source3/lib/tallocmsg.c:84(register_msg_pool_usage)
+  Registered MSG_REQ_POOL_USAGE
+[2026/07/02 17:58:52.270755,  3] ../../lib/ldb-samba/ldb_wrap.c:332(ldb_wrap_connect)
+  ldb_wrap open of idmap.ldb
+[2026/07/02 17:58:52.271501,  3] ../../lib/util/access.c:372(allow_access)
+  Allowed connection from 172.28.0.1 (172.28.0.1)

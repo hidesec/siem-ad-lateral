@@ -7,6 +7,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     krb5-user \
     winbind \
     dnsutils \
+    ldap-utils \
     && rm -rf /var/lib/apt/lists/*
 
 COPY smb.conf /etc/samba/smb.conf

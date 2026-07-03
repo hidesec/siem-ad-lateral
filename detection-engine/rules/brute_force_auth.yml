@@ -1,0 +1,14 @@
+id: brute_force_auth
+title: Possible Brute Force Authentication
+description: Multiple failed authentication attempts from the same source IP within a short window
+severity: medium
+mitre_attack: T1110
+enabled: true
+detection:
+  event_type: auth_failed
+  filters: []
+  group_by: src_ip
+  threshold:
+    count: 5
+    window_seconds: 60
+alert_dedup_seconds: 300
